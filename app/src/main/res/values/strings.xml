@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OBD Clean</string>
+    <string name="channel_service_name">Monitoramento OBD-II</string>
+    <string name="channel_service_desc">Mantém a leitura do adaptador ELM327 ativa em segundo plano.</string>
+    <string name="channel_alerts_name">Alertas do Veículo</string>
+    <string name="channel_alerts_desc">Avisos de superaquecimento, alternador, bateria e motor frio.</string>
+</resources>
